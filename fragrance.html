@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+}
+
+/* TABLE WRAPPER */
+.main-table{
+    width:1200px;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+/* HEADER */
+.header-row{
+    background:#f4d5d5;
+}
+
+.logo{
+    float:left;
+    margin-left:20px;
+}
+
+/* NAVBAR */
+.nav-row{
+    background:rgb(254,146,146);
+}
+
+.navbar{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:18px 0;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    letter-spacing:2px;
+    font-weight:bold;
+    text-transform:uppercase;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    opacity:0.7;
+}
+
+/* PRODUCT CELLS */
+.product{
+    background:#f4d5d5;
+    font-family:Arial Narrow;
+    color:rgb(50,50,50);
+    padding:15px;
+    text-align:center;
+}
+
+.product img{
+    width:400px;
+}
+
+.price{
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<table class="main-table" border="0">
+
+<!-- HEADER -->
+<tr class="header-row">
+    <th colspan="3">
+        <a href="index.html">
+            <img src="images/home_logo-removebg-preview.png" width="40px" class="logo">
+        </a>
+        <img src="images/20260204-162332_f595e322-5975-4ef0-877f-430eda7bb13a (1).avif" width="500px">
+    </th>
+</tr>
+
+<!-- NAVIGATION -->
+<tr class="nav-row">
+    <th colspan="3">
+        <div class="navbar">
+            <a href="eyes.html">Eye Palette</a>
+            <a href="Frontpage.html">Lips</a>
+            <a href="blush.html">Blush</a>
+            <a href="fragrance.html">Fragrance</a>
+            <a href="bundles.html">Bundle</a>
+        </div>
+    </th>
+</tr>
+        <tr align="center">
+            <td style="background-color: #f4d5d5; font-family: Arial Narrow ; color: rgb(50, 50, 50); ">
+           <img src="images/fragrance1.0.webp" alt="" style="width: 400px;">
+            <br>
+            <h3>Bunny Garden Perfume</h3>
+           <h4 style="text-align: left;">Snowflake Bunny--Pure Floral Accord</h4>
+           <p style="text-align: left;"> Every spritz blooms, turning ordinary days into whimsical adventures
+             <br>
+             <span style="font-size: 20px; font-weight: bold; font-family:arial narrow;">
+               $50.00
+             </span>
+             <br>
+                Shipping calculated at checkout. </p>
+       
+        </td> 
+         
+        <td align="center"  style="background-color: #f4d5d5; padding: 20px; ">           
+          <video autoplay loop controls style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            <source src="videos/fragrance1.mp4" type="video/mp4">
+          </video>
+         
+       </td>
+          
+        </td>
+        </tr>
+    </table>
+</body>
+</html>
